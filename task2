@@ -1,0 +1,13 @@
+import math
+
+def sqr(x):
+    return math.sqrt(x)
+def log(x):
+    return math.log(x)
+def sin(x):
+    return math.sin(x)
+
+x=float(input("Enter a number: "))
+print(f"Square root: {sqr(x)}")
+print(f"Logarithm: {log(x)}")
+print(f"Sine: {sin(x)}")
